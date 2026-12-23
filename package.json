@@ -13,7 +13,7 @@
     "@vercel/speed-insights": "^2.0.0",
     "ffmpeg-static": "^5.3.0",
     "pg": "^8.20.0",
-    "resend": "^4.0.0",
+    "resend": "^6.51.2",
     "stripe": "^17.0.0"
   },
   "devDependencies": {
